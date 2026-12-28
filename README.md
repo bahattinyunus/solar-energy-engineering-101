@@ -1,6 +1,9 @@
 ﻿
 # ☀️ Güneş Enerjisi Mühendisliği 101 (Solar Energy Engineering 101)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo, Güneş Enerjisi Mühendisliğine giriş yapmak isteyen öğrenciler, teknisyenler ve meraklılar için hazırlanmış açık kaynaklı bir eğitim müfredatıdır. Amacımız, güneş enerjisinin temel fiziğinden başlayarak, sistem tasarımına ve ekonomik analizlere kadar uzanan kapsamlı bir rehber sunmaktır.
 
 ---
